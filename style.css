@@ -29,3 +29,36 @@ main {
     gap: 1.5rem;
     justify-content: center;
 }
+.recipe-card{
+    background-color: white;
+    border-radius:12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    padding:1.5rem;
+    width: 300px;
+    transition:transform 0.3s ease,box-shadow 0.3s ease;
+
+}
+
+.recipe-card:hover{
+    transform:translateY(-15px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.recipe-card h3 {
+    color: #667eea;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.recipe-meta {
+    display: flex;
+    gap: 1rem;
+    margin: 0.75rem 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.recipe-card p {
+    color: #555;
+    line-height:1.5;
+}
